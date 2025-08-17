@@ -1,0 +1,82 @@
+_id,user_id,name,age,gender,email,location,status,preferred_platform,signup_date,session_time_minutes
+686a0d54d2b52943c6bc97ce,1,Virginia Liu,57,Male,stevensonrobert@fuller-salas.info,Delhi,active,Tablet,2024-12-01,7.82
+686a0d54d2b52943c6bc97d0,3,Jeffrey Turner,20,Other,irobles@brown.biz,Bangalore,active,Tablet,2025-05-11,118.62
+686a0d54d2b52943c6bc97d4,7,Emily Vincent,59,Female,kevinbell@gmail.com,Delhi,active,Tablet,2025-04-10,40.09
+686a0d54d2b52943c6bc97d6,9,Christopher Wilson,46,Female,rdunn@yahoo.com,Chennai,active,Tablet,2024-03-12,163.71
+686a0d54d2b52943c6bc97d8,11,Erica Melendez,36,Female,douglas04@webb.com,Kolkata,active,Tablet,2025-01-23,89.29
+686a0d54d2b52943c6bc97da,13,Kelly Johnson,48,Male,sheltondavid@yahoo.com,Chennai,active,Web,2025-01-27,41.4
+686a0d54d2b52943c6bc97dc,15,Shawn Ingram,28,Other,jclements@martinez-green.com,Chennai,active,Mobile,2024-07-29,45.99
+686a0d54d2b52943c6bc97dd,16,Clinton Butler,35,Other,mitchelljones@gmail.com,Mumbai,active,Mobile,2024-11-01,113.55
+686a0d54d2b52943c6bc97de,17,Shaun Ruiz,27,Other,uelliott@gmail.com,Hyderabad,active,Mobile,2023-11-05,78.09
+686a0d54d2b52943c6bc97e0,19,Mrs. Tracy Case,38,Female,stephensdavid@hutchinson-fischer.com,Bangalore,active,Mobile,2024-12-17,65.55
+686a0d54d2b52943c6bc97e1,20,Kristen Mason,53,Female,donnanunez@yahoo.com,Mumbai,active,Web,2025-05-24,100.65
+686a0d54d2b52943c6bc97e2,21,Ashley Mills,45,Female,blee@rose.com,Bangalore,active,Web,2023-11-11,107.28
+686a0d54d2b52943c6bc97e9,28,Lindsay Ray DDS,39,Female,rbrown@bradshaw.com,Kolkata,active,Mobile,2024-10-17,5.29
+686a0d54d2b52943c6bc97eb,30,Connie Collins,45,Female,larry55@hotmail.com,Mumbai,active,Tablet,2024-05-15,23.22
+686a0d54d2b52943c6bc97ee,33,Christopher Gross,39,Male,erin74@burke.com,Bangalore,active,Web,2024-01-19,9.94
+686a0d54d2b52943c6bc97ef,34,Brooke Sanchez,32,Female,trancarol@hotmail.com,Bangalore,active,Tablet,2023-08-25,56.26
+686a0d54d2b52943c6bc97f2,37,Ricky Williams,31,Other,nshelton@taylor.com,Delhi,active,Tablet,2024-02-09,154.57
+686a0d54d2b52943c6bc97f4,39,Brian Chen,44,Female,sally26@acosta-knox.com,Hyderabad,active,Tablet,2024-04-20,140.78
+686a0d54d2b52943c6bc97fa,45,Ruben Taylor,46,Other,millswalter@yahoo.com,Kolkata,active,Tablet,2025-06-24,24.11
+686a0d54d2b52943c6bc97fc,47,Mr. Mitchell Green MD,19,Other,millerdaniel@gmail.com,Hyderabad,active,Mobile,2025-01-19,54.56
+686a0d54d2b52943c6bc97fe,49,Rhonda Rojas,18,Other,brandonallison@rose.org,Bangalore,active,Tablet,2025-05-04,61.27
+686a0d54d2b52943c6bc9800,51,Paul Jones,52,Male,tflores@gmail.com,Delhi,active,Mobile,2024-01-24,29.88
+686a0d54d2b52943c6bc9807,58,Adrian Riley,50,Female,jreyes@bond.info,Bangalore,active,Tablet,2025-01-21,128.19
+686a0d54d2b52943c6bc9814,71,Rebecca Mueller,34,Other,jessica15@smith.com,Mumbai,active,Mobile,2025-03-01,57.33
+686a0d54d2b52943c6bc9816,73,Ruben May,27,Female,maycynthia@brown.com,Bangalore,active,Mobile,2025-02-14,141.52
+686a0d54d2b52943c6bc9819,76,Maria Knight,26,Other,james11@hill-scott.org,Chennai,active,Web,2023-10-28,86.28
+686a0d54d2b52943c6bc981a,77,John Owens,35,Female,hammondstephanie@heath-french.biz,Mumbai,active,Web,2024-09-02,21.82
+686a0d54d2b52943c6bc981c,79,Shannon Reese,24,Other,bakermarcus@yahoo.com,Chennai,active,Tablet,2024-12-28,122.28
+686a0d54d2b52943c6bc981d,80,William Pace,18,Other,wardleon@hotmail.com,Hyderabad,active,Web,2023-07-18,170.27
+686a0d54d2b52943c6bc9822,85,Erik Clark,36,Female,campbellellen@welch-scott.com,Kolkata,active,Web,2024-07-28,162.47
+686a0d54d2b52943c6bc9823,86,George Dixon,32,Other,david44@anderson-williams.org,Mumbai,active,Web,2024-07-02,116.02
+686a0d54d2b52943c6bc9825,88,Nancy Lopez,35,Other,beckjulie@hines.com,Hyderabad,active,Mobile,2025-01-13,66.38
+686a0d54d2b52943c6bc9826,89,Erika King,44,Female,dclark@yahoo.com,Chennai,active,Tablet,2024-07-21,136.43
+686a0d54d2b52943c6bc9828,91,Dawn Cruz,34,Male,dfletcher@yahoo.com,Mumbai,active,Tablet,2024-05-27,95.65
+686a0d54d2b52943c6bc9829,92,Daniel Perkins,60,Other,ivan69@hotmail.com,Delhi,active,Tablet,2025-01-04,74.58
+686a0d54d2b52943c6bc9830,99,Connie Salas,57,Female,natalieparker@solomon.com,Mumbai,active,Mobile,2024-07-07,114.94
+686a0d54d2b52943c6bc9834,103,Allen Morse,38,Male,lunajennifer@yahoo.com,Delhi,active,Tablet,2023-12-27,104.72
+686a0d54d2b52943c6bc9835,104,Briana Edwards,38,Other,pclark@yahoo.com,Chennai,active,Web,2023-10-04,73.5
+686a0d54d2b52943c6bc9838,107,Elizabeth Hines,56,Male,carrie22@wilson.com,Hyderabad,active,Mobile,2024-04-01,102.59
+686a0d54d2b52943c6bc983b,110,Timothy Holden,45,Female,justinwallace@gmail.com,Mumbai,active,Web,2023-07-08,51.23
+686a0d54d2b52943c6bc983c,111,Dean Williams,58,Male,nicole31@yahoo.com,Kolkata,active,Tablet,2025-05-11,112.33
+686a0d54d2b52943c6bc9843,118,David Williams,53,Male,curtis08@yahoo.com,Chennai,active,Web,2024-02-08,117.76
+686a0d54d2b52943c6bc9844,119,Jasmine Gomez,35,Male,sloanamanda@hoffman.org,Kolkata,active,Tablet,2025-04-01,164.21
+686a0d54d2b52943c6bc9847,122,Shannon Copeland,46,Male,adriansimpson@yahoo.com,Chennai,active,Mobile,2025-01-26,98.63
+686a0d54d2b52943c6bc9848,123,Charles Watts,32,Other,palexander@yahoo.com,Chennai,active,Mobile,2023-09-22,93.12
+686a0d54d2b52943c6bc984b,126,Jason Stewart,46,Male,megan67@gmail.com,Kolkata,active,Tablet,2024-11-03,162.3
+686a0d54d2b52943c6bc984d,128,Deborah Ryan,45,Female,tylerbanks@decker-heath.com,Hyderabad,active,Web,2024-10-25,125.71
+686a0d54d2b52943c6bc984e,129,Tracy Hernandez,58,Other,carol63@davis.org,Bangalore,active,Web,2024-06-17,50.95
+686a0d54d2b52943c6bc9852,133,Jessica Hawkins MD,37,Other,audrey55@webb-hernandez.com,Mumbai,active,Mobile,2024-07-11,10.71
+686a0d54d2b52943c6bc9858,139,Grace Montgomery,34,Male,jacob25@greene-schroeder.com,Hyderabad,active,Tablet,2024-04-25,11.57
+686a0d54d2b52943c6bc9859,140,Steven Castillo,20,Male,bradley55@yahoo.com,Kolkata,active,Tablet,2024-10-26,165.69
+686a0d54d2b52943c6bc985b,142,Lucas Adams,30,Female,jaredburke@kelley.info,Mumbai,active,Tablet,2025-06-13,152.49
+686a0d54d2b52943c6bc985f,146,Amy Brown,43,Female,james45@kennedy.com,Chennai,active,Web,2023-07-11,44.13
+686a0d54d2b52943c6bc9860,147,Cathy Campbell,31,Male,frenchashley@gmail.com,Kolkata,active,Web,2024-03-02,146.95
+686a0d54d2b52943c6bc9864,151,David Turner,59,Female,tpacheco@bridges-peterson.com,Mumbai,active,Mobile,2024-05-15,148.22
+686a0d54d2b52943c6bc986e,161,Robert Nichols,57,Female,kwilson@finley.net,Chennai,active,Web,2024-06-20,22.35
+686a0d54d2b52943c6bc9870,163,Shawn Massey,57,Female,victor95@gmail.com,Mumbai,active,Tablet,2025-05-13,48.63
+686a0d54d2b52943c6bc9873,166,Craig Raymond,57,Male,richard21@boyd.com,Kolkata,active,Mobile,2024-12-27,38.19
+686a0d54d2b52943c6bc9879,172,David Bennett,46,Female,vbuchanan@anderson-martin.com,Delhi,active,Mobile,2025-01-03,142.79
+686a0d54d2b52943c6bc987a,173,Daniel Bowers,46,Other,adavis@becker.net,Chennai,active,Web,2024-04-10,5.96
+686a0d54d2b52943c6bc987c,175,James Rosales,52,Other,rsoto@yahoo.com,Chennai,active,Tablet,2024-10-24,162.8
+686a0d54d2b52943c6bc987d,176,Timothy Smith,19,Male,vtorres@hotmail.com,Bangalore,active,Mobile,2025-01-30,53.56
+686a0d54d2b52943c6bc9883,182,Paul Montoya,50,Male,williamsruben@gmail.com,Chennai,active,Tablet,2024-02-22,15.1
+686a0d54d2b52943c6bc988b,190,Caitlin Wilkinson,34,Male,nicolelloyd@hotmail.com,Delhi,active,Tablet,2025-05-10,115.14
+686a0d54d2b52943c6bc9890,195,Dr. Kelly Walsh,40,Other,lynn06@yahoo.com,Hyderabad,active,Tablet,2024-01-01,24.45
+686a0d54d2b52943c6bc9891,196,Megan Goodwin,44,Other,mallorysanders@yahoo.com,Kolkata,active,Tablet,2024-01-14,85.92
+686a0d54d2b52943c6bc9895,200,Shannon Perez,60,Male,vthomas@gmail.com,Kolkata,active,Tablet,2024-09-18,61.54
+686a0d54d2b52943c6bc9896,201,Jeremy Gaines,27,Female,tiffany99@gmail.com,Delhi,active,Tablet,2025-05-18,133.64
+686a0d54d2b52943c6bc9899,204,Mr. Zachary Decker,26,Female,jamescook@mendez.com,Chennai,active,Web,2024-08-20,144.44
+686a0d54d2b52943c6bc989c,207,Paula Harris,19,Female,benjaminturner@gmail.com,Mumbai,active,Mobile,2023-11-04,15.46
+686a0d54d2b52943c6bc98a0,211,Stephanie Baker,32,Female,wrightkelly@rasmussen.org,Kolkata,active,Mobile,2025-04-28,113.34
+686a0d54d2b52943c6bc98a4,215,Crystal Baldwin,26,Female,brownsteven@hotmail.com,Kolkata,active,Mobile,2025-01-13,153.47
+686a0d54d2b52943c6bc98a7,218,Brad Jenkins,52,Male,lucas10@hotmail.com,Kolkata,active,Tablet,2023-11-16,152.04
+686a0d54d2b52943c6bc98ad,224,Timothy Fisher,36,Female,stevenskatherine@hotmail.com,Hyderabad,active,Web,2023-08-01,103.21
+686a0d54d2b52943c6bc98b2,229,John Gross,57,Female,scottmatthews@oliver.com,Chennai,active,Tablet,2024-12-22,33.77
+686a0d54d2b52943c6bc98b5,232,Tyler Anderson,18,Other,andrew37@baird-hernandez.net,Delhi,active,Web,2024-09-03,20.24
+686a0d54d2b52943c6bc98b6,233,Haley Leach,41,Other,wwong@baker.biz,Mumbai,active,Tablet,2023-12-17,160.63
+686a0d54d2b52943c6bc98b7,234,Sarah Hernandez,33,Male,umoreno@jackson.com,Chennai,active,Web,2025-06-27,56.18
+686a0d54d2b52943c6bc98b9,236,Robert Black MD,60,Other,gilbertjoseph@hotmail.com,Mumbai,active,Mobile,2024-02-14,32.9
+686a0d54d2b52943c6bc98c0,243,Amy Mills,47,Female,butlermichael@smith.com,Bangalore,active,Mobile,2024-04-25,144.95
+686a0d54d2b52943c6bc98c3,246,Mary Klein,18,Other,meganharris@gmail.com,Delhi,active,Mobile,2023-07-11,92.19
